@@ -1,1 +1,1 @@
-locate
+png
